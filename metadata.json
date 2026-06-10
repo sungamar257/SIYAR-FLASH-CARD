@@ -1,0 +1,6 @@
+{
+  "name": "Islamic International Law Flashcards",
+  "description": "An interactive study app and card selector exploring classical Islamic international law (Siyar) and relations based on Muhammad Hamidullah's 'Muslim Conduct of State'.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
